@@ -2782,7 +2782,22 @@
       "source_fingerprint": "d215ac8b33e61a8d1ce2a998"
     },
     "0acb5367-5c05-4e70-8673-4ea2a41ba937": {
-      "administrative": {},
+      "administrative": {
+        "city": null,
+        "country": "Italy",
+        "country_code": "it",
+        "county": "Naples",
+        "display_address": "Via Osservatorio, Ercolano, Naples, Campania, 80040, Italy",
+        "house_number": null,
+        "locality": "Ercolano",
+        "municipality": null,
+        "postcode": "80040",
+        "road": "Via Osservatorio",
+        "state": "Campania",
+        "suburb": null,
+        "town": "Ercolano",
+        "village": null
+      },
       "candidates": [],
       "geometry_family": "points",
       "match_quality": {
@@ -2796,19 +2811,44 @@
       },
       "osm_entity": null,
       "provenance": {
-        "enriched_at": null,
-        "enrichment_notes": "No external enrichment completed.",
-        "enrichment_sources": [],
-        "enrichment_status": "pending",
+        "enriched_at": "2026-11-29T05:23:55.345335+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
         "enrichment_version": "1.5.0",
         "preferred_language": "en",
-        "source_provenance": [],
-        "source_retrieved_at": null
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-11-29T05:23:55.345335+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=40.8195277&lon=14.4241530&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-11-29T05:23:55.345335+00:00"
       },
       "source_fingerprint": "6c600272a2dc1ed487163428"
     },
     "0b13cc97-8510-4675-a8bf-e8d09fc65440": {
-      "administrative": {},
+      "administrative": {
+        "city": "Municipal Unit of Rhodes",
+        "country": "Greece",
+        "country_code": "gr",
+        "county": "Rhodes Regional Unit",
+        "display_address": "Medieval city of Rhodes, Municipal Commune of Rhodes, Municipal Unit of Rhodes, Municipality of Rhodes, Rhodes Regional Unit, South Aegean, Aegean, 850 00, Greece",
+        "house_number": null,
+        "locality": "Municipal Unit of Rhodes",
+        "municipality": "Municipality of Rhodes",
+        "postcode": "850 00",
+        "road": null,
+        "state": "South Aegean",
+        "suburb": null,
+        "town": null,
+        "village": null
+      },
       "candidates": [],
       "geometry_family": "points",
       "match_quality": {
@@ -2822,19 +2862,44 @@
       },
       "osm_entity": null,
       "provenance": {
-        "enriched_at": null,
-        "enrichment_notes": "No external enrichment completed.",
-        "enrichment_sources": [],
-        "enrichment_status": "pending",
+        "enriched_at": "2026-11-29T05:24:11.672942+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
         "enrichment_version": "1.5.0",
         "preferred_language": "en",
-        "source_provenance": [],
-        "source_retrieved_at": null
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-11-29T05:24:11.672942+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=36.4458949&lon=28.2233037&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-11-29T05:24:11.672942+00:00"
       },
       "source_fingerprint": "96b7b286ac0a58702699ab74"
     },
     "0c19a2c1-5c3a-411e-ad17-4805388945ea": {
-      "administrative": {},
+      "administrative": {
+        "city": null,
+        "country": "Israel",
+        "country_code": "il",
+        "county": null,
+        "display_address": "Nahal Kelah, Hod Hacarmel, Tirat Karmel, Haifa Subdistrict, Haifa District, 3498838, Israel",
+        "house_number": null,
+        "locality": "Tirat Karmel",
+        "municipality": null,
+        "postcode": "3498838",
+        "road": "Nahal Kelah",
+        "state": "Haifa District",
+        "suburb": "Hod Hacarmel",
+        "town": "Tirat Karmel",
+        "village": null
+      },
       "candidates": [],
       "geometry_family": "points",
       "match_quality": {
@@ -2848,19 +2913,44 @@
       },
       "osm_entity": null,
       "provenance": {
-        "enriched_at": null,
-        "enrichment_notes": "No external enrichment completed.",
-        "enrichment_sources": [],
-        "enrichment_status": "pending",
+        "enriched_at": "2026-11-29T05:24:28.142775+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
         "enrichment_version": "1.5.0",
         "preferred_language": "en",
-        "source_provenance": [],
-        "source_retrieved_at": null
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-11-29T05:24:28.142775+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=32.7430183&lon=35.0241650&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-11-29T05:24:28.142775+00:00"
       },
       "source_fingerprint": "24a6b1fe403386e409a8caea"
     },
     "0c3cddea-11f1-458b-b953-e7a346110c14": {
-      "administrative": {},
+      "administrative": {
+        "city": "Greater London",
+        "country": "United Kingdom",
+        "country_code": "gb",
+        "county": null,
+        "display_address": "Syntax, 44, Russell Square, Bloomsbury, London Borough of Camden, Greater London, England, WC1B 4JP, United Kingdom",
+        "house_number": "44",
+        "locality": "Greater London",
+        "municipality": null,
+        "postcode": "WC1B 4JP",
+        "road": "Russell Square",
+        "state": "England",
+        "suburb": "Bloomsbury",
+        "town": null,
+        "village": null
+      },
       "candidates": [],
       "geometry_family": "points",
       "match_quality": {
@@ -2874,19 +2964,44 @@
       },
       "osm_entity": null,
       "provenance": {
-        "enriched_at": null,
-        "enrichment_notes": "No external enrichment completed.",
-        "enrichment_sources": [],
-        "enrichment_status": "pending",
+        "enriched_at": "2026-11-29T05:24:45.392516+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
         "enrichment_version": "1.5.0",
         "preferred_language": "en",
-        "source_provenance": [],
-        "source_retrieved_at": null
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-11-29T05:24:45.392516+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=51.5206600&lon=-0.1261800&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-11-29T05:24:45.392516+00:00"
       },
       "source_fingerprint": "67086f828842032e4a552fd0"
     },
     "0c3eba92-23b6-47e4-afff-55b9519385e5": {
-      "administrative": {},
+      "administrative": {
+        "city": null,
+        "country": "Italy",
+        "country_code": "it",
+        "county": "Naples",
+        "display_address": "Via Osservatorio, Ercolano, Naples, Campania, 80040, Italy",
+        "house_number": null,
+        "locality": "Ercolano",
+        "municipality": null,
+        "postcode": "80040",
+        "road": "Via Osservatorio",
+        "state": "Campania",
+        "suburb": null,
+        "town": "Ercolano",
+        "village": null
+      },
       "candidates": [],
       "geometry_family": "points",
       "match_quality": {
@@ -2900,19 +3015,44 @@
       },
       "osm_entity": null,
       "provenance": {
-        "enriched_at": null,
-        "enrichment_notes": "No external enrichment completed.",
-        "enrichment_sources": [],
-        "enrichment_status": "pending",
+        "enriched_at": "2026-11-29T05:25:01.728699+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
         "enrichment_version": "1.5.0",
         "preferred_language": "en",
-        "source_provenance": [],
-        "source_retrieved_at": null
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-11-29T05:25:01.728699+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=40.8276327&lon=14.4256470&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-11-29T05:25:01.728699+00:00"
       },
       "source_fingerprint": "0ca05f2e0ed8ffafc44bdbd6"
     },
     "0c46a951-cc00-429b-8ff2-1475ccb06105": {
-      "administrative": {},
+      "administrative": {
+        "city": "Golan Regional Council",
+        "country": "Israel",
+        "country_code": "il",
+        "county": null,
+        "display_address": "Nimrod Fortress National Park, עוקף מבצר נמרוד, Golan Regional Council, Golan Subdistrict, North District, Israel",
+        "house_number": null,
+        "locality": "Golan Regional Council",
+        "municipality": null,
+        "postcode": null,
+        "road": "עוקף מבצר נמרוד",
+        "state": "North District",
+        "suburb": null,
+        "town": null,
+        "village": null
+      },
       "candidates": [],
       "geometry_family": "points",
       "match_quality": {
@@ -2926,19 +3066,44 @@
       },
       "osm_entity": null,
       "provenance": {
-        "enriched_at": null,
-        "enrichment_notes": "No external enrichment completed.",
-        "enrichment_sources": [],
-        "enrichment_status": "pending",
+        "enriched_at": "2026-11-29T05:25:17.961691+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
         "enrichment_version": "1.5.0",
         "preferred_language": "en",
-        "source_provenance": [],
-        "source_retrieved_at": null
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-11-29T05:25:17.961691+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=33.2519282&lon=35.7129413&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-11-29T05:25:17.961691+00:00"
       },
       "source_fingerprint": "4be91236163ec3816ecc879d"
     },
     "0c4df7c1-d311-4c4f-ba4e-01025dbcf1f1": {
-      "administrative": {},
+      "administrative": {
+        "city": null,
+        "country": "Italy",
+        "country_code": "it",
+        "county": "Naples",
+        "display_address": "Souvenir bar chalet, Via Osservatorio, Ercolano, Naples, Campania, 80040, Italy",
+        "house_number": null,
+        "locality": "Ercolano",
+        "municipality": null,
+        "postcode": "80040",
+        "road": "Via Osservatorio",
+        "state": "Campania",
+        "suburb": null,
+        "town": "Ercolano",
+        "village": null
+      },
       "candidates": [],
       "geometry_family": "points",
       "match_quality": {
@@ -2952,19 +3117,44 @@
       },
       "osm_entity": null,
       "provenance": {
-        "enriched_at": null,
-        "enrichment_notes": "No external enrichment completed.",
-        "enrichment_sources": [],
-        "enrichment_status": "pending",
+        "enriched_at": "2026-11-29T05:25:34.219200+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
         "enrichment_version": "1.5.0",
         "preferred_language": "en",
-        "source_provenance": [],
-        "source_retrieved_at": null
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-11-29T05:25:34.219200+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=40.8249273&lon=14.4230688&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-11-29T05:25:34.219200+00:00"
       },
       "source_fingerprint": "5ea14254399550ab1bd42f3a"
     },
     "0c82f003-d6d3-47ad-b166-ceb140757a91": {
-      "administrative": {},
+      "administrative": {
+        "city": null,
+        "country": "Italy",
+        "country_code": "it",
+        "county": "Naples",
+        "display_address": "Via Osservatorio, Ercolano, Naples, Campania, 80040, Italy",
+        "house_number": null,
+        "locality": "Ercolano",
+        "municipality": null,
+        "postcode": "80040",
+        "road": "Via Osservatorio",
+        "state": "Campania",
+        "suburb": null,
+        "town": "Ercolano",
+        "village": null
+      },
       "candidates": [],
       "geometry_family": "points",
       "match_quality": {
@@ -2978,19 +3168,44 @@
       },
       "osm_entity": null,
       "provenance": {
-        "enriched_at": null,
-        "enrichment_notes": "No external enrichment completed.",
-        "enrichment_sources": [],
-        "enrichment_status": "pending",
+        "enriched_at": "2026-11-29T05:25:50.393639+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
         "enrichment_version": "1.5.0",
         "preferred_language": "en",
-        "source_provenance": [],
-        "source_retrieved_at": null
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-11-29T05:25:50.393639+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=40.8256270&lon=14.4239486&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-11-29T05:25:50.393639+00:00"
       },
       "source_fingerprint": "7e74b0da854240853c9e13a4"
     },
     "0c846ad8-adca-41c3-a05e-67c5ae853910": {
-      "administrative": {},
+      "administrative": {
+        "city": null,
+        "country": "United States",
+        "country_code": "us",
+        "county": "San Benito County",
+        "display_address": "Mission San Juan Bautista, 19, Franklin Street, San Juan Bautista, San Benito County, California, 95045, United States",
+        "house_number": "19",
+        "locality": "San Juan Bautista",
+        "municipality": null,
+        "postcode": "95045",
+        "road": "Franklin Street",
+        "state": "California",
+        "suburb": null,
+        "town": null,
+        "village": "San Juan Bautista"
+      },
       "candidates": [],
       "geometry_family": "points",
       "match_quality": {
@@ -3004,19 +3219,44 @@
       },
       "osm_entity": null,
       "provenance": {
-        "enriched_at": null,
-        "enrichment_notes": "No external enrichment completed.",
-        "enrichment_sources": [],
-        "enrichment_status": "pending",
+        "enriched_at": "2026-11-29T05:26:06.911999+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
         "enrichment_version": "1.5.0",
         "preferred_language": "en",
-        "source_provenance": [],
-        "source_retrieved_at": null
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-11-29T05:26:06.911999+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=36.8455680&lon=-121.5358621&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-11-29T05:26:06.911999+00:00"
       },
       "source_fingerprint": "cd9111f328d96315dfa8d90e"
     },
     "0c95e140-92b1-451b-b52f-6558b1e8d6c1": {
-      "administrative": {},
+      "administrative": {
+        "city": "Galil Tachton Regional Council",
+        "country": "Israel",
+        "country_code": "il",
+        "county": null,
+        "display_address": "Galil Tachton Regional Council, Kinneret Subdistrict, North District, 1697200, Israel",
+        "house_number": null,
+        "locality": "Galil Tachton Regional Council",
+        "municipality": null,
+        "postcode": "1697200",
+        "road": null,
+        "state": "North District",
+        "suburb": null,
+        "town": null,
+        "village": null
+      },
       "candidates": [],
       "geometry_family": "points",
       "match_quality": {
@@ -3030,14 +3270,24 @@
       },
       "osm_entity": null,
       "provenance": {
-        "enriched_at": null,
-        "enrichment_notes": "No external enrichment completed.",
-        "enrichment_sources": [],
-        "enrichment_status": "pending",
+        "enriched_at": "2026-11-29T05:26:23.060198+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
         "enrichment_version": "1.5.0",
         "preferred_language": "en",
-        "source_provenance": [],
-        "source_retrieved_at": null
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-11-29T05:26:23.060198+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=32.8052900&lon=35.4576733&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-11-29T05:26:23.060198+00:00"
       },
       "source_fingerprint": "b1555dabb37fdd3c7f5e75f9"
     },
