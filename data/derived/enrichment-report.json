@@ -1,63 +1,45 @@
 {
   "by_status": {
-    "completed": 64,
-    "pending": 1153,
+    "completed": 74,
+    "pending": 1144,
     "unsupported_geometry": 3
   },
-  "completed": 64,
-  "completion_percent": 5.26,
-  "eligible_points": 1217,
+  "completed": 74,
+  "completion_percent": 6.08,
+  "eligible_points": 1218,
   "errors_this_run": [],
   "failed_requests": 0,
   "network_enabled": true,
   "network_requests": 10,
   "release_ready": false,
-  "remaining_eligible": 1153,
-  "reused": 54,
-  "total": 1220,
+  "remaining_eligible": 1144,
+  "reused": 64,
+  "total": 1221,
   "updated_this_run": [
     {
       "action": "reverse_geocoding",
       "country": "Italy",
       "enrichment_status": "completed",
       "geometry_family": "points",
-      "globalid": "0acb5367-5c05-4e70-8673-4ea2a41ba937",
+      "globalid": "0cb1f133-16b6-4d91-83c1-c5c39584cc71",
       "locality": "Ercolano",
       "name": "BeenHere_QuickCapture_POI"
-    },
-    {
-      "action": "reverse_geocoding",
-      "country": "Greece",
-      "enrichment_status": "completed",
-      "geometry_family": "points",
-      "globalid": "0b13cc97-8510-4675-a8bf-e8d09fc65440",
-      "locality": "Municipal Unit of Rhodes",
-      "name": "Entrance to Old City"
-    },
-    {
-      "action": "reverse_geocoding",
-      "country": "Israel",
-      "enrichment_status": "completed",
-      "geometry_family": "points",
-      "globalid": "0c19a2c1-5c3a-411e-ad17-4805388945ea",
-      "locality": "Tirat Karmel",
-      "name": null
     },
     {
       "action": "reverse_geocoding",
       "country": "United Kingdom",
       "enrichment_status": "completed",
       "geometry_family": "points",
-      "globalid": "0c3cddea-11f1-458b-b953-e7a346110c14",
-      "locality": "Greater London",
-      "name": "Rails"
+      "globalid": "0cc573a7-8499-415b-b702-9a878ff93476",
+      "locality": "City of Westminster",
+      "name": "Hide Park Corner"
     },
     {
       "action": "reverse_geocoding",
       "country": "Italy",
       "enrichment_status": "completed",
       "geometry_family": "points",
-      "globalid": "0c3eba92-23b6-47e4-afff-55b9519385e5",
+      "globalid": "0cc65e4d-37dd-4397-b0ec-2dab50da2ad5",
       "locality": "Ercolano",
       "name": "BeenHere_QuickCapture_POI"
     },
@@ -66,16 +48,25 @@
       "country": "Israel",
       "enrichment_status": "completed",
       "geometry_family": "points",
-      "globalid": "0c46a951-cc00-429b-8ff2-1475ccb06105",
-      "locality": "Golan Regional Council",
-      "name": null
+      "globalid": "0cf9facc-93b3-4f23-bebb-e63cb6211837",
+      "locality": "Modiin-Maccabim-Reut",
+      "name": "Hashmonai'm Museum"
     },
     {
       "action": "reverse_geocoding",
       "country": "Italy",
       "enrichment_status": "completed",
       "geometry_family": "points",
-      "globalid": "0c4df7c1-d311-4c4f-ba4e-01025dbcf1f1",
+      "globalid": "0d0dccd2-592d-4b78-a3e5-ffaa9333b6a2",
+      "locality": "Naples",
+      "name": "BeenHere_QuickCapture_POI"
+    },
+    {
+      "action": "reverse_geocoding",
+      "country": "Italy",
+      "enrichment_status": "completed",
+      "geometry_family": "points",
+      "globalid": "0d6eb8ab-6369-4347-ac55-91dc81a395a5",
       "locality": "Ercolano",
       "name": "BeenHere_QuickCapture_POI"
     },
@@ -84,27 +75,36 @@
       "country": "Italy",
       "enrichment_status": "completed",
       "geometry_family": "points",
-      "globalid": "0c82f003-d6d3-47ad-b166-ceb140757a91",
+      "globalid": "0d780148-8c06-4f4d-be2a-717cdadeffa2",
       "locality": "Ercolano",
       "name": "BeenHere_QuickCapture_POI"
     },
     {
       "action": "reverse_geocoding",
-      "country": "United States",
+      "country": "Italy",
       "enrichment_status": "completed",
       "geometry_family": "points",
-      "globalid": "0c846ad8-adca-41c3-a05e-67c5ae853910",
-      "locality": "San Juan Bautista",
-      "name": "Mission San Juan Bautista"
+      "globalid": "0d7b5b8b-c326-4af3-96be-3c849fe11bae",
+      "locality": "Ercolano",
+      "name": "BeenHere_QuickCapture_POI"
+    },
+    {
+      "action": "reverse_geocoding",
+      "country": "Italy",
+      "enrichment_status": "completed",
+      "geometry_family": "points",
+      "globalid": "0dd71314-598c-4814-aaeb-a250eddd429d",
+      "locality": "Ercolano",
+      "name": "BeenHere_QuickCapture_POI"
     },
     {
       "action": "reverse_geocoding",
       "country": "Israel",
       "enrichment_status": "completed",
       "geometry_family": "points",
-      "globalid": "0c95e140-92b1-451b-b52f-6558b1e8d6c1",
-      "locality": "Galil Tachton Regional Council",
-      "name": "Geological Park"
+      "globalid": "0ddc4a1c-7b4c-4b94-8f7a-6ef1204634a7",
+      "locality": "Misgav Regional Council",
+      "name": "Sherbet Kana"
     }
   ]
 }

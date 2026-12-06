@@ -9,7 +9,7 @@
       "sourceUrl": "https://services5.arcgis.com/eJYUV73IZAY87Jwy/arcgis/rest/services/POI_Feature_Layer_view/FeatureServer/0",
       "geometryFamily": "point",
       "esriGeometryType": "esriGeometryPoint",
-      "entityCount": 1217,
+      "entityCount": 1218,
       "hasAttachments": true,
       "maxRecordCount": 1000,
       "objectIdField": "OBJECTID",
@@ -196,11 +196,11 @@
         ]
       },
       "attachmentSummary": {
-        "references": 1091,
-        "local": 1087,
+        "references": 1093,
+        "local": 1089,
         "remote": 4,
         "byKind": {
-          "image": 1087,
+          "image": 1089,
           "audio": 0,
           "video": 4,
           "other": 0
