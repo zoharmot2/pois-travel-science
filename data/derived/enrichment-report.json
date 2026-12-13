@@ -1,110 +1,110 @@
 {
   "by_status": {
-    "completed": 74,
-    "pending": 1144,
+    "completed": 84,
+    "pending": 1157,
     "unsupported_geometry": 3
   },
-  "completed": 74,
-  "completion_percent": 6.08,
-  "eligible_points": 1218,
+  "completed": 84,
+  "completion_percent": 6.77,
+  "eligible_points": 1241,
   "errors_this_run": [],
   "failed_requests": 0,
   "network_enabled": true,
   "network_requests": 10,
   "release_ready": false,
-  "remaining_eligible": 1144,
-  "reused": 64,
-  "total": 1221,
+  "remaining_eligible": 1157,
+  "reused": 74,
+  "total": 1244,
   "updated_this_run": [
     {
       "action": "reverse_geocoding",
       "country": "Italy",
       "enrichment_status": "completed",
       "geometry_family": "points",
-      "globalid": "0cb1f133-16b6-4d91-83c1-c5c39584cc71",
-      "locality": "Ercolano",
+      "globalid": "03963738-995f-4435-b764-b8feb57204cf",
+      "locality": "Rome",
+      "name": "Treviso Fountain"
+    },
+    {
+      "action": "reverse_geocoding",
+      "country": "Italy",
+      "enrichment_status": "completed",
+      "geometry_family": "points",
+      "globalid": "0746d323-4bd7-434d-a49e-956f1c8f267c",
+      "locality": "Rome",
+      "name": "Whispers Wall"
+    },
+    {
+      "action": "reverse_geocoding",
+      "country": "Israel",
+      "enrichment_status": "completed",
+      "geometry_family": "points",
+      "globalid": "0de6ae80-17a8-4652-8a10-d3fbda548af3",
+      "locality": "רמת גן",
       "name": "BeenHere_QuickCapture_POI"
+    },
+    {
+      "action": "reverse_geocoding",
+      "country": "Italy",
+      "enrichment_status": "completed",
+      "geometry_family": "points",
+      "globalid": "0df55cd4-c9a4-43b0-9dc4-12363e6f51de",
+      "locality": "Capri",
+      "name": "BeenHere_QuickCapture_POI"
+    },
+    {
+      "action": "reverse_geocoding",
+      "country": "Israel",
+      "enrichment_status": "completed",
+      "geometry_family": "points",
+      "globalid": "0df638f4-2235-4257-82d3-b9613117a043",
+      "locality": "Hof HaCarmel Regional Council",
+      "name": "T15"
+    },
+    {
+      "action": "reverse_geocoding",
+      "country": "Palestinian Territories",
+      "enrichment_status": "completed",
+      "geometry_family": "points",
+      "globalid": "0e42c7f1-1ba2-43b9-99cd-3e0e6ddef7ff",
+      "locality": "Mateh Binyamin Regional Council",
+      "name": "Aaa"
+    },
+    {
+      "action": "reverse_geocoding",
+      "country": "Israel",
+      "enrichment_status": "completed",
+      "geometry_family": "points",
+      "globalid": "0e89dd9e-3ff0-47fa-9168-1bb3581d1189",
+      "locality": "Modiin-Maccabim-Reut",
+      "name": "Bed time"
     },
     {
       "action": "reverse_geocoding",
       "country": "United Kingdom",
       "enrichment_status": "completed",
       "geometry_family": "points",
-      "globalid": "0cc573a7-8499-415b-b702-9a878ff93476",
-      "locality": "City of Westminster",
-      "name": "Hide Park Corner"
+      "globalid": "0eef4aa7-d043-4ef3-bbde-a85896b76188",
+      "locality": "Winchester",
+      "name": "Cathedral"
+    },
+    {
+      "action": "reverse_geocoding",
+      "country": "United Kingdom",
+      "enrichment_status": "completed",
+      "geometry_family": "points",
+      "globalid": "0f6b8a84-a9f4-477d-9e60-a816d190b6ba",
+      "locality": "Greater London",
+      "name": "Russell Square"
     },
     {
       "action": "reverse_geocoding",
       "country": "Italy",
       "enrichment_status": "completed",
       "geometry_family": "points",
-      "globalid": "0cc65e4d-37dd-4397-b0ec-2dab50da2ad5",
+      "globalid": "0f889cf2-15d3-443a-967d-746cb6f73236",
       "locality": "Ercolano",
       "name": "BeenHere_QuickCapture_POI"
-    },
-    {
-      "action": "reverse_geocoding",
-      "country": "Israel",
-      "enrichment_status": "completed",
-      "geometry_family": "points",
-      "globalid": "0cf9facc-93b3-4f23-bebb-e63cb6211837",
-      "locality": "Modiin-Maccabim-Reut",
-      "name": "Hashmonai'm Museum"
-    },
-    {
-      "action": "reverse_geocoding",
-      "country": "Italy",
-      "enrichment_status": "completed",
-      "geometry_family": "points",
-      "globalid": "0d0dccd2-592d-4b78-a3e5-ffaa9333b6a2",
-      "locality": "Naples",
-      "name": "BeenHere_QuickCapture_POI"
-    },
-    {
-      "action": "reverse_geocoding",
-      "country": "Italy",
-      "enrichment_status": "completed",
-      "geometry_family": "points",
-      "globalid": "0d6eb8ab-6369-4347-ac55-91dc81a395a5",
-      "locality": "Ercolano",
-      "name": "BeenHere_QuickCapture_POI"
-    },
-    {
-      "action": "reverse_geocoding",
-      "country": "Italy",
-      "enrichment_status": "completed",
-      "geometry_family": "points",
-      "globalid": "0d780148-8c06-4f4d-be2a-717cdadeffa2",
-      "locality": "Ercolano",
-      "name": "BeenHere_QuickCapture_POI"
-    },
-    {
-      "action": "reverse_geocoding",
-      "country": "Italy",
-      "enrichment_status": "completed",
-      "geometry_family": "points",
-      "globalid": "0d7b5b8b-c326-4af3-96be-3c849fe11bae",
-      "locality": "Ercolano",
-      "name": "BeenHere_QuickCapture_POI"
-    },
-    {
-      "action": "reverse_geocoding",
-      "country": "Italy",
-      "enrichment_status": "completed",
-      "geometry_family": "points",
-      "globalid": "0dd71314-598c-4814-aaeb-a250eddd429d",
-      "locality": "Ercolano",
-      "name": "BeenHere_QuickCapture_POI"
-    },
-    {
-      "action": "reverse_geocoding",
-      "country": "Israel",
-      "enrichment_status": "completed",
-      "geometry_family": "points",
-      "globalid": "0ddc4a1c-7b4c-4b94-8f7a-6ef1204634a7",
-      "locality": "Misgav Regional Council",
-      "name": "Sherbet Kana"
     }
   ]
 }
