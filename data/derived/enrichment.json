@@ -180,6 +180,57 @@
       },
       "source_fingerprint": "91b6eaeff9a9312ba96c506c"
     },
+    "009b8b29-4c2f-4482-9362-39314ce737ba": {
+      "administrative": {
+        "city": "Kos",
+        "country": "Greece",
+        "country_code": "gr",
+        "county": "Kos Regional Unit",
+        "display_address": "Defterdar Mosque, Ιπποκράτους, Πλατεία Διαγόρα, Ampavris, Kos, Municipality of Kos, Kos Regional Unit, South Aegean, Aegean, 853 00, Greece",
+        "house_number": null,
+        "locality": "Kos",
+        "municipality": "Municipality of Kos",
+        "postcode": "853 00",
+        "road": "Ιπποκράτους",
+        "state": "South Aegean",
+        "suburb": "Ampavris",
+        "town": null,
+        "village": null
+      },
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": "2026-12-20T03:30:12.255048+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-12-20T03:30:12.255048+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=36.8933490&lon=27.2888790&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-12-20T03:30:12.255048+00:00"
+      },
+      "source_fingerprint": "401898e70d938cc4beac4ee1"
+    },
     "00bda73c-32d2-49ed-8a24-f43c03607218": {
       "administrative": {
         "city": "Vienna",
@@ -383,6 +434,57 @@
         "source_retrieved_at": "2026-10-26T12:23:12.162008+00:00"
       },
       "source_fingerprint": "74f14a9aaed60366d320edd8"
+    },
+    "01635c2a-ba61-4378-889b-859607e64a4d": {
+      "administrative": {
+        "city": "Reggio Calabria",
+        "country": "Italy",
+        "country_code": "it",
+        "county": "Reggio Calabria",
+        "display_address": "Calajunco Yacht Club, Lungomare di Reggio Calabria, Reggio Calabria, Calabria, 89125, Italy",
+        "house_number": null,
+        "locality": "Reggio Calabria",
+        "municipality": null,
+        "postcode": "89125",
+        "road": "Lungomare di Reggio Calabria",
+        "state": "Calabria",
+        "suburb": null,
+        "town": null,
+        "village": null
+      },
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": "2026-12-20T03:30:28.818580+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-12-20T03:30:28.818580+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=38.1140000&lon=15.6460000&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-12-20T03:30:28.818580+00:00"
+      },
+      "source_fingerprint": "acf237755e5d6d3d12854a0b"
     },
     "0163605b-7861-4980-907e-dc8c03edc4a9": {
       "administrative": {
@@ -741,6 +843,57 @@
       },
       "source_fingerprint": "7f536a8e5bfbce1112a41915"
     },
+    "0347b353-8090-4d86-85d9-78ce4a25e4fa": {
+      "administrative": {
+        "city": null,
+        "country": "Turkey",
+        "country_code": "tr",
+        "county": null,
+        "display_address": "Tepehan, Altınözü, Hatay, Mediterranean Region, Turkey",
+        "house_number": null,
+        "locality": "Altınözü",
+        "municipality": null,
+        "postcode": null,
+        "road": null,
+        "state": null,
+        "suburb": null,
+        "town": "Altınözü",
+        "village": "Tepehan"
+      },
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": "2026-12-20T03:30:44.934100+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-12-20T03:30:44.934100+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=36.1582990&lon=36.2300530&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-12-20T03:30:44.934100+00:00"
+      },
+      "source_fingerprint": "8d4c8f1bd781943db486dce8"
+    },
     "034c846a-0b11-47da-9c47-a16499df7ebc": {
       "administrative": {
         "city": null,
@@ -1097,6 +1250,57 @@
         "source_retrieved_at": "2026-11-01T04:05:39.967257+00:00"
       },
       "source_fingerprint": "6d62c3009f97caed441be58f"
+    },
+    "04429412-a14b-4e65-b296-101a25b4b3b1": {
+      "administrative": {
+        "city": "Rome",
+        "country": "Italy",
+        "country_code": "it",
+        "county": "Roma Capitale",
+        "display_address": "Via di San Nicola de' Cesarini, Pigna, Municipio Roma I, Rome, Roma Capitale, Lazio, 00186, Italy",
+        "house_number": null,
+        "locality": "Rome",
+        "municipality": null,
+        "postcode": "00186",
+        "road": "Via di San Nicola de' Cesarini",
+        "state": "Lazio",
+        "suburb": "Municipio Roma I",
+        "town": null,
+        "village": null
+      },
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": "2026-12-20T03:31:01.158049+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-12-20T03:31:01.158049+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=41.8954808&lon=12.4768889&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-12-20T03:31:01.158049+00:00"
+      },
+      "source_fingerprint": "b34002e1c8c0768ac0581528"
     },
     "0445ea73-750d-4027-92ea-4a65b26f884b": {
       "administrative": {
@@ -2526,6 +2730,57 @@
       },
       "source_fingerprint": "d3d7061d004ec83ceebd41bc"
     },
+    "097ad480-f452-4f5f-8705-deeb878820bb": {
+      "administrative": {
+        "city": "L'Aquila",
+        "country": "Italy",
+        "country_code": "it",
+        "county": "L'Aquila",
+        "display_address": "Basilica di Santa Maria di Collemaggio, Viale Girolamo da Vicenza, Area Direzionale di Collemaggio, Torretta, L'Aquila, Abruzzo, 67100, Italy",
+        "house_number": null,
+        "locality": "L'Aquila",
+        "municipality": null,
+        "postcode": "67100",
+        "road": "Viale Girolamo da Vicenza",
+        "state": "Abruzzo",
+        "suburb": "Torretta",
+        "town": null,
+        "village": null
+      },
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": "2026-12-20T03:31:17.773481+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-12-20T03:31:17.773481+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=42.3428000&lon=13.4044000&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-12-20T03:31:17.773481+00:00"
+      },
+      "source_fingerprint": "abb45eff723ca1c002d383b4"
+    },
     "09e4b486-9703-426d-a894-df7dfd959060": {
       "administrative": {
         "city": null,
@@ -2984,6 +3239,57 @@
         "source_retrieved_at": "2026-11-29T05:24:11.672942+00:00"
       },
       "source_fingerprint": "96b7b286ac0a58702699ab74"
+    },
+    "0b98cdaa-7c40-4740-af72-e25d07b16b27": {
+      "administrative": {
+        "city": null,
+        "country": "Italy",
+        "country_code": "it",
+        "county": "Udine",
+        "display_address": "Scuole Santa Maria degli Angeli, Via Pio Paschini, Sottocastello, Maniaglia, Gemona del Friuli, Udine, Friuli – Venezia Giulia, 33013, Italy",
+        "house_number": null,
+        "locality": "Gemona del Friuli",
+        "municipality": null,
+        "postcode": "33013",
+        "road": "Via Pio Paschini",
+        "state": "Friuli – Venezia Giulia",
+        "suburb": null,
+        "town": "Gemona del Friuli",
+        "village": "Maniaglia"
+      },
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": "2026-12-20T03:31:33.966359+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-12-20T03:31:33.966359+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=46.2780000&lon=13.1350000&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-12-20T03:31:33.966359+00:00"
+      },
+      "source_fingerprint": "8670511096ffd5fd4df5a3ad"
     },
     "0c19a2c1-5c3a-411e-ad17-4805388945ea": {
       "administrative": {
@@ -4312,7 +4618,22 @@
       "source_fingerprint": "5a63dfaadda4468aa45efa74"
     },
     "0f8af592-8793-4e81-8923-de28867ac32c": {
-      "administrative": {},
+      "administrative": {
+        "city": null,
+        "country": "Italy",
+        "country_code": "it",
+        "county": "Naples",
+        "display_address": "Souvenir bar chalet, Via Osservatorio, Ercolano, Naples, Campania, 80040, Italy",
+        "house_number": null,
+        "locality": "Ercolano",
+        "municipality": null,
+        "postcode": "80040",
+        "road": "Via Osservatorio",
+        "state": "Campania",
+        "suburb": null,
+        "town": "Ercolano",
+        "village": null
+      },
       "candidates": [],
       "geometry_family": "points",
       "match_quality": {
@@ -4326,19 +4647,44 @@
       },
       "osm_entity": null,
       "provenance": {
-        "enriched_at": null,
-        "enrichment_notes": "No external enrichment completed.",
-        "enrichment_sources": [],
-        "enrichment_status": "pending",
+        "enriched_at": "2026-12-20T03:31:50.519723+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
         "enrichment_version": "1.5.0",
         "preferred_language": "en",
-        "source_provenance": [],
-        "source_retrieved_at": null
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-12-20T03:31:50.519723+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=40.8251702&lon=14.4233964&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-12-20T03:31:50.519723+00:00"
       },
       "source_fingerprint": "cacc977e21e6affffdfbbf5f"
     },
     "103b8443-7520-49c0-b0cd-48b184d36a3e": {
-      "administrative": {},
+      "administrative": {
+        "city": null,
+        "country": "Italy",
+        "country_code": "it",
+        "county": "Naples",
+        "display_address": "Via Osservatorio, Ercolano, Naples, Campania, 80040, Italy",
+        "house_number": null,
+        "locality": "Ercolano",
+        "municipality": null,
+        "postcode": "80040",
+        "road": "Via Osservatorio",
+        "state": "Campania",
+        "suburb": null,
+        "town": "Ercolano",
+        "village": null
+      },
       "candidates": [],
       "geometry_family": "points",
       "match_quality": {
@@ -4352,19 +4698,44 @@
       },
       "osm_entity": null,
       "provenance": {
-        "enriched_at": null,
-        "enrichment_notes": "No external enrichment completed.",
-        "enrichment_sources": [],
-        "enrichment_status": "pending",
+        "enriched_at": "2026-12-20T03:32:07.066676+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
         "enrichment_version": "1.5.0",
         "preferred_language": "en",
-        "source_provenance": [],
-        "source_retrieved_at": null
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-12-20T03:32:07.066676+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=40.8270954&lon=14.4261555&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-12-20T03:32:07.066676+00:00"
       },
       "source_fingerprint": "75e97a2d4ff8a5d0a24546f4"
     },
     "10a04f8b-c5eb-4d28-bf89-3a08501c74a2": {
-      "administrative": {},
+      "administrative": {
+        "city": null,
+        "country": "Italy",
+        "country_code": "it",
+        "county": "Naples",
+        "display_address": "Via Osservatorio, Ercolano, Naples, Campania, 80040, Italy",
+        "house_number": null,
+        "locality": "Ercolano",
+        "municipality": null,
+        "postcode": "80040",
+        "road": "Via Osservatorio",
+        "state": "Campania",
+        "suburb": null,
+        "town": "Ercolano",
+        "village": null
+      },
       "candidates": [],
       "geometry_family": "points",
       "match_quality": {
@@ -4378,19 +4749,44 @@
       },
       "osm_entity": null,
       "provenance": {
-        "enriched_at": null,
-        "enrichment_notes": "No external enrichment completed.",
-        "enrichment_sources": [],
-        "enrichment_status": "pending",
+        "enriched_at": "2026-12-20T03:32:23.622328+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
         "enrichment_version": "1.5.0",
         "preferred_language": "en",
-        "source_provenance": [],
-        "source_retrieved_at": null
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-12-20T03:32:23.622328+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=40.8201101&lon=14.4235532&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-12-20T03:32:23.622328+00:00"
       },
       "source_fingerprint": "06b93f0325a7bc032f9d4616"
     },
     "10cf2736-bb25-4fa3-9894-cce8b94e0397": {
-      "administrative": {},
+      "administrative": {
+        "city": "Galil Tachton Regional Council",
+        "country": "Israel",
+        "country_code": "il",
+        "county": null,
+        "display_address": "7717, Galil Tachton Regional Council, Kinneret Subdistrict, North District, 1697200, Israel",
+        "house_number": null,
+        "locality": "Galil Tachton Regional Council",
+        "municipality": null,
+        "postcode": "1697200",
+        "road": "7717",
+        "state": "North District",
+        "suburb": null,
+        "town": null,
+        "village": null
+      },
       "candidates": [],
       "geometry_family": "points",
       "match_quality": {
@@ -4404,14 +4800,24 @@
       },
       "osm_entity": null,
       "provenance": {
-        "enriched_at": null,
-        "enrichment_notes": "No external enrichment completed.",
-        "enrichment_sources": [],
-        "enrichment_status": "pending",
+        "enriched_at": "2026-12-20T03:32:40.108718+00:00",
+        "enrichment_notes": "Administrative location obtained from OpenStreetMap through Nominatim (reverse geocoding).",
+        "enrichment_sources": [
+          "OpenStreetMap / Nominatim"
+        ],
+        "enrichment_status": "completed",
         "enrichment_version": "1.5.0",
         "preferred_language": "en",
-        "source_provenance": [],
-        "source_retrieved_at": null
+        "source_provenance": [
+          {
+            "license": "ODbL-1.0",
+            "method": "reverse_geocoding",
+            "retrieved_at": "2026-12-20T03:32:40.108718+00:00",
+            "source": "OpenStreetMap / Nominatim",
+            "source_url": "https://nominatim.openstreetmap.org/reverse?lat=32.8001217&lon=35.4593117&format=jsonv2&addressdetails=1&zoom=18&namedetails=1&accept-language=en"
+          }
+        ],
+        "source_retrieved_at": "2026-12-20T03:32:40.108718+00:00"
       },
       "source_fingerprint": "5bd6c51e4d28eb0bb3644f2c"
     },
@@ -4648,6 +5054,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "cd1b3323234bbcfe55655364"
+    },
+    "121e96b8-fe9f-407d-b815-a1109fab32e6": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "2797b2fb29576aa2dc237627"
     },
     "128c9a38-bc5a-4faa-97af-c3313c130b49": {
       "administrative": {},
@@ -5064,6 +5496,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "eeab97300b35043cb8652115"
+    },
+    "15cb26e6-0266-4012-9a72-ade27aaa9375": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "6e8eb571ed0a6da324a6ee38"
     },
     "1616667d-a6d1-4e04-aa97-770cad484def": {
       "administrative": {},
@@ -5975,6 +6433,32 @@
       },
       "source_fingerprint": "d42d9e1b27bfa8947488c653"
     },
+    "1d877f35-6df2-4bbe-ad44-cc6f86576a54": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "1ff577e9314d95b1ce30d4aa"
+    },
     "1de7bd76-4be1-4eea-a18a-44573b8d60e1": {
       "administrative": {},
       "candidates": [],
@@ -6521,6 +7005,32 @@
       },
       "source_fingerprint": "9935c3c5712d1b0710a3893b"
     },
+    "215b92a8-e548-4c78-94ae-0a27048167c0": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "d60416748d3fe810289e0d75"
+    },
     "215ef393-03b0-4202-ac83-4be6a4d78d94": {
       "administrative": {},
       "candidates": [],
@@ -6729,6 +7239,32 @@
       },
       "source_fingerprint": "10777e8476cfc8a15ff946c9"
     },
+    "23c46025-f38f-432b-a9d1-1c838fd677ed": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "51eb5419d1750f3d278bbc17"
+    },
     "23c7c41d-3b43-4a10-bcb5-0130ba3c4448": {
       "administrative": {},
       "candidates": [],
@@ -6858,6 +7394,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "2e8f7b7d0166bcf412fbb8fb"
+    },
+    "2530a221-3a56-40dd-80fb-1848eb0967f6": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "1c8cc68c18bf655bc57a59ed"
     },
     "256084a3-a755-4ff6-afca-56889d8aaeef": {
       "administrative": {},
@@ -7431,6 +7993,32 @@
       },
       "source_fingerprint": "4dd3f092b987e8a82a998479"
     },
+    "29ee2e7e-ed61-4000-a548-dcabbf00a28a": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "f866721d7933105f0e52c912"
+    },
     "2a2d1f89-0086-4c10-ad91-4d94ae1fc35e": {
       "administrative": {},
       "candidates": [],
@@ -7560,6 +8148,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "f108ca3a591a649b0be55f27"
+    },
+    "2b0421d0-0d43-4e2c-8da0-a747089b72b4": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "6bfdc57d91f87866be78462c"
     },
     "2b0fde75-cebe-4c75-a584-25f186e1759d": {
       "administrative": {},
@@ -7767,7 +8381,33 @@
         "source_provenance": [],
         "source_retrieved_at": null
       },
-      "source_fingerprint": "25df6412f3dfbbdccd2f1022"
+      "source_fingerprint": "7468b61e6bb3ed1710c1bdc6"
+    },
+    "2ba76e74-4136-4f8d-859e-57bbb7143309": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "26d433163bd37d5a15b82f7d"
     },
     "2ba90577-9bf1-4e93-a0c7-63afeaf6dc00": {
       "administrative": {},
@@ -7925,6 +8565,32 @@
       },
       "source_fingerprint": "c775c992dacfc095e99455e0"
     },
+    "2d28b560-2a27-4470-b470-eb8f1c6523dd": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "687cdf7c8bb894f054ab50d9"
+    },
     "2d71d9f2-47f6-4a27-82d4-5aa520103a7c": {
       "administrative": {},
       "candidates": [],
@@ -7949,7 +8615,7 @@
         "source_provenance": [],
         "source_retrieved_at": null
       },
-      "source_fingerprint": "57df12d6aebc4919412b7536"
+      "source_fingerprint": "7aaaba9cfb5201346a316e69"
     },
     "2d72df6c-e18d-4634-9fa3-e05764b09ecd": {
       "administrative": {},
@@ -8340,6 +9006,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "c2568b4e822bc3bee44919cd"
+    },
+    "2fb8f313-fdae-4a17-8e3d-b857ac092699": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "606b56370add64cfb7d8aa91"
     },
     "2fc5f7db-16af-4ed6-92d7-f7c46b18acce": {
       "administrative": {},
@@ -8886,6 +9578,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "63ab9409f08d75c6ccf17d74"
+    },
+    "33a341d6-4245-4b5e-83a0-188ab095c108": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "e98bb91bcbebd183078dfbe2"
     },
     "34959f3c-bc16-497d-acd6-2d09c375ed83": {
       "administrative": {},
@@ -9459,6 +10177,32 @@
       },
       "source_fingerprint": "bedd24c36c5e0659badd48e0"
     },
+    "37be2493-c0d4-425a-ac41-cbe64238b169": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "30fd2fd73ede458b9d013cd8"
+    },
     "37c81589-2046-4fa0-b524-74364c404769": {
       "administrative": {},
       "candidates": [],
@@ -9640,6 +10384,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "b552154bd351693fcf8b7c12"
+    },
+    "392b1c83-c231-4ca4-8a18-54b9b5d11da4": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "c9bddb0cdcd1aeacb389b9c9"
     },
     "392ba4f6-fecd-4f08-8b4c-ccb554ddc04a": {
       "administrative": {},
@@ -10161,6 +10931,32 @@
       },
       "source_fingerprint": "cdf1fab774cf4773f1da5dae"
     },
+    "3f011fb0-0001-4ac0-901b-074e671898b3": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "cdebd2c94eabc9f42a68cd73"
+    },
     "3f16bcde-3bf9-4677-b6c1-5a0d1a380ec5": {
       "administrative": {},
       "candidates": [],
@@ -10212,6 +11008,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "e7340050b1153a664b7a528e"
+    },
+    "3f433886-7591-418d-9f76-c77cbf956a4f": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "4f02c3bc680ba8d5c676224b"
     },
     "3f4f7d25-f2eb-4d9b-9f70-c95585313801": {
       "administrative": {},
@@ -10472,6 +11294,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "1fe523bc1449bd8445ec3a48"
+    },
+    "41cbef3b-638f-4137-8333-f084a516ea6d": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "c206fa7c66d6aecddad9d812"
     },
     "41efb331-2365-49d0-b213-2d34b62b3675": {
       "administrative": {},
@@ -10889,6 +11737,32 @@
       },
       "source_fingerprint": "952ec7a994caa98b94416110"
     },
+    "44a63c46-320b-4a53-b727-425a987a4ac2": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "13ea829cce0dc0a32c2092ec"
+    },
     "44eae5c4-6682-4967-aa53-11aacbc4efff": {
       "administrative": {},
       "candidates": [],
@@ -10941,6 +11815,32 @@
       },
       "source_fingerprint": "853d74fcdd51efafe32438f0"
     },
+    "453e574b-bd1d-4f6f-ac87-d1f45e2dd340": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "8f71ea088d17ae38ff609f03"
+    },
     "4580209b-f093-4c64-a8b5-632489119f0b": {
       "administrative": {},
       "candidates": [],
@@ -10966,6 +11866,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "88faec0c8fd94a11c542fe67"
+    },
+    "458f0806-4a2d-48d3-9b1b-b0e57874a976": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "a5fa6fd537ea1e9ff291f1fa"
     },
     "45f33524-857a-45ce-9a1e-37f906349fbc": {
       "administrative": {},
@@ -11017,7 +11943,7 @@
         "source_provenance": [],
         "source_retrieved_at": null
       },
-      "source_fingerprint": "57ed60e5d718408c54f0ee50"
+      "source_fingerprint": "ed24f8156e2917990843c76e"
     },
     "46549abd-2d77-4656-8d1f-aced20b6f349": {
       "administrative": {},
@@ -11174,6 +12100,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "2250e38afb1b9677a1a43c74"
+    },
+    "47211dd5-edd2-4be4-bf85-4172b8378e60": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "978bbab19e0c3a3e698d777c"
     },
     "472b3e63-183b-45c9-98c6-4785986231de": {
       "administrative": {},
@@ -11460,6 +12412,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "74d46578398b47ae1e2a2a00"
+    },
+    "49adafa3-1a2e-439a-aba5-3a4afe320463": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "ffc45c2ac63737dc6e64fd25"
     },
     "49b633f5-dd67-40af-9581-d426b349423a": {
       "administrative": {},
@@ -11877,6 +12855,58 @@
       },
       "source_fingerprint": "aa664f21b53fd181d1ae0ca8"
     },
+    "4bea3267-7d84-4201-82b0-45d99b4d71ed": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "5f2f0b31c6665bce8e6c85a0"
+    },
+    "4c281049-e8ee-44e6-97c9-c77a556b8f48": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "9a8be8050c18e577a9ed34e6"
+    },
     "4cbabd53-4779-4c24-b192-02767824e318": {
       "administrative": {},
       "candidates": [],
@@ -12189,6 +13219,32 @@
       },
       "source_fingerprint": "d2197883c588eb63113c69b6"
     },
+    "4f28e486-9238-4630-bd77-770db29c12c5": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "24894dd8718bd9c089ec8e12"
+    },
     "4f601126-f88f-4b2d-b25b-d59888e7e784": {
       "administrative": {},
       "candidates": [],
@@ -12396,6 +13452,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "eee4f7ff6ba0f3e72605da89"
+    },
+    "50e70a67-028b-49ed-aa32-8bdcbd980679": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "1f3dd9bc13f6eb3db0c3ff22"
     },
     "50ff5d58-7e2f-4b51-bf27-2b48c3fe9a7e": {
       "administrative": {},
@@ -14373,6 +15455,32 @@
       },
       "source_fingerprint": "2705b21f5ba7eb9c642b7e2e"
     },
+    "5cc07f46-58cc-47dd-9dc6-1d029405d360": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "fc5605f29a7e9386bbfc0ac2"
+    },
     "5cfdc049-62ab-4e86-a45f-f74bebe99552": {
       "administrative": {},
       "candidates": [],
@@ -14581,6 +15689,58 @@
       },
       "source_fingerprint": "111fa084d77fb6346084e762"
     },
+    "5e2278c0-f480-4520-bdec-d0ba910ce175": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "468cba445dd47f4b8caf00c7"
+    },
+    "5e6051d1-9476-44b1-a245-1850d11a911f": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "755dabaf16dd8fba83fcf9ab"
+    },
     "5f0570d3-b3a0-4138-92e6-acc734eb92e9": {
       "administrative": {},
       "candidates": [],
@@ -14658,6 +15818,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "82f2a747671e36c52961e775"
+    },
+    "5f4cf3ca-93f4-4f09-9f1a-273651efcbdb": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "8891137bc8b08388fc7fa5ff"
     },
     "5fc055df-0f7a-458d-8bd5-bb2eaeb22c1d": {
       "administrative": {},
@@ -15491,6 +16677,32 @@
       },
       "source_fingerprint": "30180d2d17206ab1567c43ec"
     },
+    "64f4dcfc-97bb-497d-bf95-876cc6fc42f2": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "2d81612517c60a6b2a75ae7a"
+    },
     "64f55e27-747e-48df-871b-183725b4c514": {
       "administrative": {},
       "candidates": [],
@@ -16167,6 +17379,32 @@
       },
       "source_fingerprint": "2a6b0c1d151128faee7ccddb"
     },
+    "6b488d8c-dd1a-411f-b72c-5f6249cc470f": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "01273e48ee932b32d39f3f36"
+    },
     "6b492046-60b2-4671-b66a-f15e09141a58": {
       "administrative": {},
       "candidates": [],
@@ -16427,6 +17665,32 @@
       },
       "source_fingerprint": "b4786a9b5a9a24a3528417a2"
     },
+    "6cf0ac79-e3ae-4d75-b39f-6882d0a6ea8f": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "7a58f3251f92fc649c8f7fe2"
+    },
     "6d0e3e0b-50fd-4d72-b3bd-8e5d5f30562c": {
       "administrative": {},
       "candidates": [],
@@ -16556,6 +17820,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "2dffbfe277a70f2a885104af"
+    },
+    "6dc66999-0ade-496c-a904-1b7539d2b9eb": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "b033f22356e10c65311a5e54"
     },
     "6dd586ff-1490-43b6-8228-dcee96a9d5c0": {
       "administrative": {},
@@ -17025,6 +18315,32 @@
       },
       "source_fingerprint": "e525646dd4d80c93d7a67332"
     },
+    "7073a28c-d744-40fb-a9bf-9a7931b24d24": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "476df52a54cb475809fa8d26"
+    },
     "70df97d5-cf71-49fe-956c-b56710bb9179": {
       "administrative": {},
       "candidates": [],
@@ -17129,6 +18445,58 @@
       },
       "source_fingerprint": "104b2ef7a822017e38eaffa6"
     },
+    "7180e692-b41f-40da-8f47-e760f742d424": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "dd51a7351e850fab38dee234"
+    },
+    "71e97ffd-e58a-441f-adc0-26ecfff0af7c": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "ef4774eaab1621e23cbd92e8"
+    },
     "72602830-3c52-4f3a-a475-68913d4c236c": {
       "administrative": {},
       "candidates": [],
@@ -17206,6 +18574,58 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "3113468687111c5c33926a4b"
+    },
+    "72f03eeb-f1b8-47ea-91b9-60ce22021413": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "d46524bf970dccd16f867d70"
+    },
+    "7302c598-3150-4c21-b62a-48d454237172": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "427273cc874701aad0a23216"
     },
     "73d7cf0d-7367-454b-83c6-fa3aec1a2894": {
       "administrative": {},
@@ -17779,6 +19199,32 @@
       },
       "source_fingerprint": "5949d9a27b2a97ad8c510dad"
     },
+    "790a0c18-acf9-4035-9239-51d93d48bdcb": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "cbfae74420f119e7b69caac8"
+    },
     "793437d8-4ef8-4777-9e36-c83e3e1697ff": {
       "administrative": {},
       "candidates": [],
@@ -17909,6 +19355,32 @@
       },
       "source_fingerprint": "320fa51943897681353068ce"
     },
+    "79c4b685-74c3-42f3-900e-ed8c2b07b26e": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "a641c36ba885731f9b3b0787"
+    },
     "79d24afd-90d9-4c3c-9cae-bb858655354d": {
       "administrative": {},
       "candidates": [],
@@ -18012,6 +19484,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "6a81f526b12c48b98064b264"
+    },
+    "7a556031-9a75-4bd6-8e31-4d510ce0f417": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "ff89942cdcf9726df0c45b30"
     },
     "7a5b5401-40b6-4fbd-bb6a-fcc5495ad270": {
       "administrative": {},
@@ -18532,6 +20030,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "a1b6f9f979e733ddc983aaa4"
+    },
+    "7db73eeb-7b8a-4bc2-95db-3b1d768458b3": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "2e043e969a57eb52fb89cbc5"
     },
     "7ddcb17d-245f-4ed8-8fa5-dad77ad7a8c7": {
       "administrative": {},
@@ -19339,6 +20863,32 @@
       },
       "source_fingerprint": "8dff825622423890330de489"
     },
+    "85fdf03a-d3d2-4296-ad46-b4dce3345116": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "1e772c99bf6e0ba4a69af5b8"
+    },
     "861c64a5-6464-4625-9c81-e0d3eec735dd": {
       "administrative": {},
       "candidates": [],
@@ -19416,6 +20966,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "939bb22e24dc784fb1f9ef42"
+    },
+    "86c17382-36d5-4ebf-8bb7-99760a3fd022": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "8ad98aadfe980f6ed7caf6c3"
     },
     "86dc4ae4-3ba5-4be0-b3bc-d36d664512b0": {
       "administrative": {},
@@ -19573,6 +21149,32 @@
       },
       "source_fingerprint": "607476fd72d99f3346f586c2"
     },
+    "87be0532-3072-491e-87be-3105649256c0": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "08d55cb3ed50d5960d213f85"
+    },
     "8867a380-afd1-4fe2-936c-38cd6f46e450": {
       "administrative": {},
       "candidates": [],
@@ -19624,6 +21226,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "3ab97f442e7824362ffd1624"
+    },
+    "889361a8-2c21-4298-be80-b3b6e159ee1e": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "f0a5dc3017a0bf5916fa4d23"
     },
     "88a29196-3a37-4ae7-bc2b-ff8aed16d57a": {
       "administrative": {},
@@ -20015,6 +21643,32 @@
       },
       "source_fingerprint": "1b6882e9d209480848847f81"
     },
+    "8b4e1fe8-3e47-47dc-9a72-02585fa8303e": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "a81ed226f22701acab4717fe"
+    },
     "8b5f6acc-4758-4822-a1dc-79fd9eaa648c": {
       "administrative": {},
       "candidates": [],
@@ -20093,6 +21747,58 @@
       },
       "source_fingerprint": "ad1df605dd085c88896a8581"
     },
+    "8bc0e2d3-f5cc-4839-ab7d-3e49c9d33dcf": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "a1130c63ced0f684d6a9afa7"
+    },
+    "8bcddb2c-ce0d-4b87-bd32-63e3f756c329": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "16fba30a7f48ec79bea8a9a5"
+    },
     "8bd95b8d-4318-492c-b48f-fb9c9f2b6d34": {
       "administrative": {},
       "candidates": [],
@@ -20118,6 +21824,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "0ddfa6f306b89584851b063c"
+    },
+    "8bfa11ee-2303-4976-90c9-c4fa3cab58eb": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "f1a289f7d7d46514b02fdc9e"
     },
     "8c510430-ff6e-4d04-90fe-15a7386866af": {
       "administrative": {},
@@ -20222,6 +21954,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "f097d45f3fbeee3cefdc21e7"
+    },
+    "8dc9e3e8-3962-43ea-a379-eb38771ff825": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "fa8e85323d7c0fdce2db4971"
     },
     "8dd67169-ec80-4a43-b25c-12dc91e7a522": {
       "administrative": {},
@@ -20405,6 +22163,32 @@
       },
       "source_fingerprint": "e2fbbcc7d23817ad51ca7a80"
     },
+    "8fa67ac4-d959-4487-809a-2adb63b79a2a": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "1c7faf02d364b8ff22ad6249"
+    },
     "8fb14764-6339-4220-9025-203cbf9bb512": {
       "administrative": {},
       "candidates": [],
@@ -20456,6 +22240,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "ab3a78c51d3a861ec7257e57"
+    },
+    "9028d2c0-63d8-4503-86f3-9323f398ed5e": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "13385e254e18d6fc9c6fea9f"
     },
     "9044e5fa-b9fb-480f-a3a2-69f44bd03356": {
       "administrative": {},
@@ -20924,6 +22734,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "b6bf97a727fa8efad4528344"
+    },
+    "938b809e-d289-47a1-9146-1a366b5ea513": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "3bfdb363ec857290053f05ae"
     },
     "93dc60d7-d49a-42ed-a9e9-9dd1ab965647": {
       "administrative": {},
@@ -21549,6 +23385,32 @@
       },
       "source_fingerprint": "83055da8933c9685edbef6fa"
     },
+    "99071b0f-d0aa-46cc-b2c2-39db36f425f2": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "b101d098874784009f3c18d4"
+    },
     "9969136b-eb0d-499c-a917-424b9875bb08": {
       "administrative": {},
       "candidates": [],
@@ -21574,6 +23436,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "c8abe075cb041ccf0dc27d8d"
+    },
+    "99841acb-cfb6-4063-b0bc-8a2b59c0a659": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "e81d7dcaf2a721f34cb3aa00"
     },
     "99a4da74-a393-461e-b5d7-4d522535c667": {
       "administrative": {},
@@ -21652,6 +23540,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "503106c429a0f2fcdbf3ccb5"
+    },
+    "9a06c679-f0d7-4143-aeaa-29483ef9e29b": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "73f72fa738fea21842de17cd"
     },
     "9a10939f-cb25-4d70-969e-e302317e1802": {
       "administrative": {},
@@ -22615,6 +24529,32 @@
       },
       "source_fingerprint": "0a51f85770d52e022ea97c2a"
     },
+    "a1bd68f3-d936-440a-965c-25fe92735d79": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "d44ca1d240129f4d6a5b7bf9"
+    },
     "a1ee8ccc-c9c0-43f2-aa8f-8c55ba210d90": {
       "administrative": {},
       "candidates": [],
@@ -22823,6 +24763,32 @@
       },
       "source_fingerprint": "4f248f955379414251b986d5"
     },
+    "a3b8581b-7dfb-4b18-95f0-7026ae90f783": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "64e6d5eb419ae7f016755bd2"
+    },
     "a3cd57fd-1dfa-40bc-b6cc-2eb374aa38b3": {
       "administrative": {},
       "candidates": [],
@@ -22953,6 +24919,32 @@
       },
       "source_fingerprint": "823651e223b6885852b5c6c6"
     },
+    "a5bafd2d-8104-4330-8c01-7df3b7f1ff2b": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "daa7a9d07542e51b313142d5"
+    },
     "a601813d-70fe-4f19-ba68-002358c3af76": {
       "administrative": {},
       "candidates": [],
@@ -23004,6 +24996,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "6ddff602d69b5a0d4ff92003"
+    },
+    "a664ea8f-7256-491a-831d-48a3ab5bb1c2": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "e08a11f13356595df3f4d1d7"
     },
     "a666d151-d6d1-48b6-84be-583823820f5e": {
       "administrative": {},
@@ -23161,6 +25179,32 @@
       },
       "source_fingerprint": "aec52159e2ef4d255ab211d7"
     },
+    "a7b0cac5-d984-4a43-a7bd-a2dab201a49c": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "5a0b59b65436e609a0fa6a85"
+    },
     "a7bdf1dc-ad87-46c9-a333-1ef863399bc3": {
       "administrative": {},
       "candidates": [],
@@ -23186,6 +25230,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "526be22a9bb2b01250aa0521"
+    },
+    "a7e68d5b-43d4-4efb-8fcc-208feb0d7fbf": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "1c014a363bb3073a6ef41b77"
     },
     "a7eef900-63ce-417d-a3b6-c5b4802ccc03": {
       "administrative": {},
@@ -23629,6 +25699,32 @@
       },
       "source_fingerprint": "77315c5bd3678a7112ead547"
     },
+    "a9ee6727-a715-45b3-a03e-f62c4a5f5000": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "0d0e1a89fb363adc5cf8dc1f"
+    },
     "a9f38bb7-4246-4103-b84a-653c7c990770": {
       "administrative": {},
       "candidates": [],
@@ -23888,6 +25984,84 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "53e1eb59a2b4832020293d3a"
+    },
+    "ad81a275-b1ef-4f4f-8063-0118521524de": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "d6cb54695cc978f41974b569"
+    },
+    "adb1857c-a241-4256-b52b-d13cefc093e9": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "88724f6219777092c9d3265e"
+    },
+    "adbfd01b-0150-469e-8cdc-e73a2885fd2b": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "86faf3c46fefbaf16f2ba231"
     },
     "adc4aa23-17d2-45c3-a1cc-3b30dd98c372": {
       "administrative": {},
@@ -24200,6 +26374,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "7cfc79734c5030e733904887"
+    },
+    "afbec527-42ba-4984-a911-ed7a05ecd80a": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "f6415d7b22668c8c960f2342"
     },
     "afc4ff15-b1af-4891-9b13-d711a8105daa": {
       "administrative": {},
@@ -24565,6 +26765,32 @@
       },
       "source_fingerprint": "f9cb94ddbbe569c6db24e403"
     },
+    "b19c2324-0e9c-4066-9f0d-c8a392b6b268": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "60ed133e212d0657797247f3"
+    },
     "b1cb130c-42d0-4963-a865-c3b253e24cee": {
       "administrative": {},
       "candidates": [],
@@ -24590,6 +26816,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "2b253278d3b55678b01e1292"
+    },
+    "b1cd59bc-8bfb-4a6c-aedb-1899bbb18c97": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "5be91f07acf477444eb9573b"
     },
     "b1daee03-9da1-4dbf-8354-da3c5bca1ed2": {
       "administrative": {},
@@ -25969,6 +28221,32 @@
       },
       "source_fingerprint": "ea893c207b8b4d7f177f8464"
     },
+    "bc29fee4-318c-49e7-96dd-6cbc406d8a57": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "4f600592544ac35d3ed1ea5b"
+    },
     "bc30640a-6346-4211-9519-a8a0793bbe2b": {
       "administrative": {},
       "candidates": [],
@@ -26593,6 +28871,32 @@
       },
       "source_fingerprint": "e3f50abad9b391c07df7331f"
     },
+    "bfc20bfd-3cd1-4268-9840-ba12e5930747": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "bbc16d94601c0d744d6dd659"
+    },
     "bfc4eafa-3e94-4310-a638-d45e5e5935e5": {
       "administrative": {},
       "candidates": [],
@@ -26879,6 +29183,32 @@
       },
       "source_fingerprint": "f392496b86aa2f13a98ff9a6"
     },
+    "c2ceba20-55a7-4a97-82d3-cbd6ebb3dd4d": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "ba63d6571ec79a434b7248ec"
+    },
     "c2d2fc4b-ac8f-44b7-b0df-7aa23e516b70": {
       "administrative": {},
       "candidates": [],
@@ -27086,6 +29416,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "71d7d9efdd675a24c745c54a"
+    },
+    "c3b37d66-24cb-411c-8258-49caf3d1600c": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "4cc2db5e1209e62ada43a519"
     },
     "c3cafa7d-4ce3-459f-8fa7-f1991c964595": {
       "administrative": {},
@@ -27321,6 +29677,58 @@
       },
       "source_fingerprint": "61b1b2a6a0a0d87b46abfcf1"
     },
+    "c477036e-18cc-4f14-af94-dec83db5b464": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "799d7699172b85a81c6cfded"
+    },
+    "c4bd251c-92da-4a95-87fe-d045864736e4": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "0f9a76d0e670abf282cb3434"
+    },
     "c4dd9b97-5f88-4ff9-9253-28dccf95928e": {
       "administrative": {},
       "candidates": [],
@@ -27346,6 +29754,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "a3408fcefe69feb46fbd16db"
+    },
+    "c4fab7b4-a58b-4cce-bb1f-be9aa6364849": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "5ff5ad5c51b4f1325e67ab3d"
     },
     "c5865a4e-a343-443d-91fa-6541ed2f11ec": {
       "administrative": {},
@@ -27633,6 +30067,32 @@
       },
       "source_fingerprint": "672f8b5fcb01c9fc1ab601f8"
     },
+    "c8a25054-36f0-4f6d-b52e-9a40e974b836": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "14e43228b75e755461780280"
+    },
     "c911cb7d-02a8-44de-a761-7927fff8b959": {
       "administrative": {},
       "candidates": [],
@@ -27658,6 +30118,58 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "8dcfa204be781e443dc006dd"
+    },
+    "c91f45ff-633e-4e0a-97c8-07ebb83bdabb": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "b759cc9c4298591acba4fd25"
+    },
+    "c93b6d52-674b-4edb-ba79-5f94954afd47": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "6dd01f66d14abfcf3751f0ab"
     },
     "c9967608-8101-4eb2-b58b-d7d18377312b": {
       "administrative": {},
@@ -27840,6 +30352,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "b0874910a5f0f543cf0d07d6"
+    },
+    "cb48c5c7-bb9c-48f4-946a-58b26d771fd2": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "08dfe2b2e473888f3445be5b"
     },
     "cb4d6b82-6f69-4519-a41d-11a945ea9844": {
       "administrative": {},
@@ -28517,6 +31055,32 @@
       },
       "source_fingerprint": "22b2dbfcfcde2caee804058d"
     },
+    "cfc53f6d-4403-426b-b67a-a3ad3daef17e": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "5cef6326d5f49ea73ba9575b"
+    },
     "cfdbb079-97f9-405d-a55f-17182fff2e5a": {
       "administrative": {},
       "candidates": [],
@@ -28776,6 +31340,58 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "d0171e88ee09c1c971debfaa"
+    },
+    "d12ceb0d-af39-44bd-abdb-65f6c44de27d": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "5ef51a5261f8568035b2e7e6"
+    },
+    "d14923ba-330e-4a1d-b239-fa51444a4e64": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "430dbdc651e103bfca979659"
     },
     "d14cb18e-e62d-4d3d-8536-f2fea60eb02d": {
       "administrative": {},
@@ -29401,6 +32017,32 @@
       },
       "source_fingerprint": "15f832d036cd4f9aa4993e67"
     },
+    "d4f4b378-02aa-42c7-8674-19004aa204f9": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "da91709a6a0cfe01032f6aea"
+    },
     "d525944d-3e23-4737-aaea-b9c1c864996d": {
       "administrative": {},
       "candidates": [],
@@ -29452,6 +32094,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "2ff6dd30493e621b2cdd0a49"
+    },
+    "d5f7e80d-f3c0-4417-9567-7eb167968979": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "692181da91948248033553f9"
     },
     "d6f3b7fe-2243-4332-a2ab-f5644f73fca6": {
       "administrative": {},
@@ -29608,6 +32276,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "5cacb33dd8cda91802b640ad"
+    },
+    "d869980d-348b-45b9-b800-fb1b3443e57e": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "3c8560003a3cd9ba4ae538fc"
     },
     "d8a4a1e7-b5da-4433-b78a-f55784dd215c": {
       "administrative": {},
@@ -30597,6 +33291,32 @@
       },
       "source_fingerprint": "6aa85e6b4438ed3241ba6df2"
     },
+    "e075a07b-d1e4-40a0-99ae-66433a27a5fd": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "992afe39b1c68fadde1f9454"
+    },
     "e10ae622-9ef1-4412-8b2b-9c01f61cdfe7": {
       "administrative": {},
       "candidates": [],
@@ -30831,6 +33551,58 @@
       },
       "source_fingerprint": "8968924e07b01977b7c14a5e"
     },
+    "e2b4fd42-e884-4b14-81e3-b375d76f00ee": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "177a4d91b2fc40bb0ba0209c"
+    },
+    "e2b7bd74-f002-41c0-ae51-52e5d58eb320": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "04aa7bd874be98f59b319208"
+    },
     "e32f5680-13a8-424e-ba38-31c3a979dc23": {
       "administrative": {},
       "candidates": [],
@@ -30883,6 +33655,32 @@
       },
       "source_fingerprint": "6e7b49c9938d0eca653d6a1b"
     },
+    "e351f51b-2479-4ffa-9cf3-fab39a714520": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "9f526831d868ea800a4bfb72"
+    },
     "e468a745-d63a-49fb-8dfa-0debabedea94": {
       "administrative": {},
       "candidates": [],
@@ -30934,6 +33732,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "d4fdd14f40e560193487ae5c"
+    },
+    "e5867580-f767-45c8-8e0a-b8f929297223": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "8cf2ef2d59364fa2dbd28f26"
     },
     "e593e6d4-165d-4738-9426-a3db1d4dd6f6": {
       "administrative": {},
@@ -31090,6 +33914,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "d60648a283f683815b169e14"
+    },
+    "e75db691-92a6-4f5c-a5cf-e235456cb931": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "367875254e2640c288fdcd09"
     },
     "e7908ab7-2b12-4488-8879-d7af9765567d": {
       "administrative": {},
@@ -31766,6 +34616,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "2c7996fa42ca7d2573283dfd"
+    },
+    "ec9aa0d6-710e-4e04-b378-e8d1007cf470": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "d24d95e04621f0771988f6e0"
     },
     "ecaeb3c0-1126-43b1-b358-bd85ecce2fbd": {
       "administrative": {},
@@ -32521,6 +35397,32 @@
       },
       "source_fingerprint": "0234b4a0e36607da281fa4c0"
     },
+    "f0dfb169-d852-4c21-b1b4-2d25a44a1a0a": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "0388ffed9aa256b951a80636"
+    },
     "f0e6b56b-d066-4d3c-8593-b9d301341b22": {
       "administrative": {},
       "candidates": [],
@@ -32936,6 +35838,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "1d4f51eef7a6271d81d1cfa2"
+    },
+    "f47d25b7-de1f-430e-8dc0-e291f0f55d77": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "14c353a4118304913ed9d185"
     },
     "f4982634-184f-4c3d-be18-39691b301c97": {
       "administrative": {},
@@ -33665,6 +36593,32 @@
       },
       "source_fingerprint": "e666fe0c126203b1e9b8b11b"
     },
+    "fa550621-db6c-4b56-9fd6-2e7314d6f39c": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "2a5c84b42ac780887c3e9ce1"
+    },
     "fa5c0afa-0cbe-4dfb-a616-8b700088d0db": {
       "administrative": {},
       "candidates": [],
@@ -34054,6 +37008,32 @@
         "source_retrieved_at": null
       },
       "source_fingerprint": "2391ad4a6c238d1778c45f0a"
+    },
+    "fd856e80-b30c-4a74-9f74-986a9599093f": {
+      "administrative": {},
+      "candidates": [],
+      "geometry_family": "points",
+      "match_quality": {
+        "match_distance_m": null,
+        "match_evidence": [],
+        "match_method": null,
+        "match_score": null,
+        "match_status": "no_match",
+        "review_status": "not_reviewed",
+        "spatial_relation": null
+      },
+      "osm_entity": null,
+      "provenance": {
+        "enriched_at": null,
+        "enrichment_notes": "No external enrichment completed.",
+        "enrichment_sources": [],
+        "enrichment_status": "pending",
+        "enrichment_version": "1.5.0",
+        "preferred_language": "en",
+        "source_provenance": [],
+        "source_retrieved_at": null
+      },
+      "source_fingerprint": "de9e733ad20d3dd3d6ff064d"
     },
     "fd920838-f28e-405e-82ca-f49ccc52c52a": {
       "administrative": {},

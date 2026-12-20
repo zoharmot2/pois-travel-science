@@ -1,110 +1,110 @@
 {
   "by_status": {
-    "completed": 84,
-    "pending": 1157,
+    "completed": 94,
+    "pending": 1252,
     "unsupported_geometry": 3
   },
-  "completed": 84,
-  "completion_percent": 6.77,
-  "eligible_points": 1241,
+  "completed": 94,
+  "completion_percent": 6.98,
+  "eligible_points": 1346,
   "errors_this_run": [],
   "failed_requests": 0,
   "network_enabled": true,
   "network_requests": 10,
   "release_ready": false,
-  "remaining_eligible": 1157,
-  "reused": 74,
-  "total": 1244,
+  "remaining_eligible": 1252,
+  "reused": 84,
+  "total": 1349,
   "updated_this_run": [
     {
       "action": "reverse_geocoding",
+      "country": "Greece",
+      "enrichment_status": "completed",
+      "geometry_family": "points",
+      "globalid": "009b8b29-4c2f-4482-9362-39314ce737ba",
+      "locality": "Kos",
+      "name": "Kos - Defterdar Mosque"
+    },
+    {
+      "action": "reverse_geocoding",
       "country": "Italy",
       "enrichment_status": "completed",
       "geometry_family": "points",
-      "globalid": "03963738-995f-4435-b764-b8feb57204cf",
+      "globalid": "01635c2a-ba61-4378-889b-859607e64a4d",
+      "locality": "Reggio Calabria",
+      "name": "Reggio Calabria"
+    },
+    {
+      "action": "reverse_geocoding",
+      "country": "Turkey",
+      "enrichment_status": "completed",
+      "geometry_family": "points",
+      "globalid": "0347b353-8090-4d86-85d9-78ce4a25e4fa",
+      "locality": "Altınözü",
+      "name": "Tepehan - Olive Grove Ground Failure"
+    },
+    {
+      "action": "reverse_geocoding",
+      "country": "Italy",
+      "enrichment_status": "completed",
+      "geometry_family": "points",
+      "globalid": "04429412-a14b-4e65-b296-101a25b4b3b1",
       "locality": "Rome",
-      "name": "Treviso Fountain"
+      "name": "Largo Argentina"
     },
     {
       "action": "reverse_geocoding",
       "country": "Italy",
       "enrichment_status": "completed",
       "geometry_family": "points",
-      "globalid": "0746d323-4bd7-434d-a49e-956f1c8f267c",
-      "locality": "Rome",
-      "name": "Whispers Wall"
-    },
-    {
-      "action": "reverse_geocoding",
-      "country": "Israel",
-      "enrichment_status": "completed",
-      "geometry_family": "points",
-      "globalid": "0de6ae80-17a8-4652-8a10-d3fbda548af3",
-      "locality": "רמת גן",
-      "name": "BeenHere_QuickCapture_POI"
+      "globalid": "097ad480-f452-4f5f-8705-deeb878820bb",
+      "locality": "L'Aquila",
+      "name": "L'Aquila - Basilica di Collemaggio"
     },
     {
       "action": "reverse_geocoding",
       "country": "Italy",
       "enrichment_status": "completed",
       "geometry_family": "points",
-      "globalid": "0df55cd4-c9a4-43b0-9dc4-12363e6f51de",
-      "locality": "Capri",
-      "name": "BeenHere_QuickCapture_POI"
-    },
-    {
-      "action": "reverse_geocoding",
-      "country": "Israel",
-      "enrichment_status": "completed",
-      "geometry_family": "points",
-      "globalid": "0df638f4-2235-4257-82d3-b9613117a043",
-      "locality": "Hof HaCarmel Regional Council",
-      "name": "T15"
-    },
-    {
-      "action": "reverse_geocoding",
-      "country": "Palestinian Territories",
-      "enrichment_status": "completed",
-      "geometry_family": "points",
-      "globalid": "0e42c7f1-1ba2-43b9-99cd-3e0e6ddef7ff",
-      "locality": "Mateh Binyamin Regional Council",
-      "name": "Aaa"
-    },
-    {
-      "action": "reverse_geocoding",
-      "country": "Israel",
-      "enrichment_status": "completed",
-      "geometry_family": "points",
-      "globalid": "0e89dd9e-3ff0-47fa-9168-1bb3581d1189",
-      "locality": "Modiin-Maccabim-Reut",
-      "name": "Bed time"
-    },
-    {
-      "action": "reverse_geocoding",
-      "country": "United Kingdom",
-      "enrichment_status": "completed",
-      "geometry_family": "points",
-      "globalid": "0eef4aa7-d043-4ef3-bbde-a85896b76188",
-      "locality": "Winchester",
-      "name": "Cathedral"
-    },
-    {
-      "action": "reverse_geocoding",
-      "country": "United Kingdom",
-      "enrichment_status": "completed",
-      "geometry_family": "points",
-      "globalid": "0f6b8a84-a9f4-477d-9e60-a816d190b6ba",
-      "locality": "Greater London",
-      "name": "Russell Square"
+      "globalid": "0b98cdaa-7c40-4740-af72-e25d07b16b27",
+      "locality": "Gemona del Friuli",
+      "name": "Gemona del Friuli"
     },
     {
       "action": "reverse_geocoding",
       "country": "Italy",
       "enrichment_status": "completed",
       "geometry_family": "points",
-      "globalid": "0f889cf2-15d3-443a-967d-746cb6f73236",
+      "globalid": "0f8af592-8793-4e81-8923-de28867ac32c",
       "locality": "Ercolano",
       "name": "BeenHere_QuickCapture_POI"
+    },
+    {
+      "action": "reverse_geocoding",
+      "country": "Italy",
+      "enrichment_status": "completed",
+      "geometry_family": "points",
+      "globalid": "103b8443-7520-49c0-b0cd-48b184d36a3e",
+      "locality": "Ercolano",
+      "name": "BeenHere_QuickCapture_POI"
+    },
+    {
+      "action": "reverse_geocoding",
+      "country": "Italy",
+      "enrichment_status": "completed",
+      "geometry_family": "points",
+      "globalid": "10a04f8b-c5eb-4d28-bf89-3a08501c74a2",
+      "locality": "Ercolano",
+      "name": "BeenHere_QuickCapture_POI"
+    },
+    {
+      "action": "reverse_geocoding",
+      "country": "Israel",
+      "enrichment_status": "completed",
+      "geometry_family": "points",
+      "globalid": "10cf2736-bb25-4fa3-9894-cce8b94e0397",
+      "locality": "Galil Tachton Regional Council",
+      "name": "Scoria Rock"
     }
   ]
 }
